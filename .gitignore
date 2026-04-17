@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+.env
+.venv/
+venv/
+Stock-predictor/node_modules/
+Stock-predictor/dist/
+.DS_Store
