@@ -10,3 +10,4 @@ venv/
 Stock-predictor/node_modules/
 Stock-predictor/dist/
 .DS_Store
+bfg.jar
